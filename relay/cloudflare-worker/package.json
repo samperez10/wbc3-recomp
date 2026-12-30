@@ -1,0 +1,10 @@
+{
+  "name": "wbc3-relay-worker",
+  "version": "1.5.0",
+  "private": true,
+  "description": "Zero-storage Cloudflare Workers + Durable Objects WebSocket relay for Warlords Battlecry III Online Rooms",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

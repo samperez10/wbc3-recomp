@@ -1,0 +1,12 @@
+name = "wbc3-relay"
+main = "src/worker.js"
+compatibility_date = "2024-11-01"
+
+[durable_objects]
+bindings = [
+  { name = "WBC3_ROOMS", class_name = "Wbc3RoomDO" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Wbc3RoomDO"]
